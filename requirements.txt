@@ -10,13 +10,13 @@ cspy>=0.1.2
 ### Test ###
 pytest
 # sudo apt install python3.14-dev graphviz libgraphviz-dev pkg-config
-pygraphviz~=1.14
+pygraphviz~=2.0
 tabulate
-click~=8.4.2
+click~=8.5.0
 psutil~=7.2.2
 ### Package ###
-twine>=6.1.0
-packaging>=26.2
+twine>=7.0.0
+packaging>=26.3
 build
 ### Ext ###
 pydoc-markdown
